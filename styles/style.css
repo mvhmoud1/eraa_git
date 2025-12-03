@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Glory", sans-serif;
+}
+.container {
+  margin: 24px auto;
+  max-width: 1236px;
+}
+.container header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0;
+  font-family: "Cairo", sans-serif;
+}
+.container header > span {
+  height: 3px;
+  width: 50px;
+  background-color: #007BFF;
+  border-radius: 60px;
+  display: block;
+  margin-bottom: 50px;
+}
+.container .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.container .card {
+  padding: 10px;
+  border: 1px solid #32323232;
+  border-radius: 6px;
+  width: 300px;
+}
+.container .card > img {
+  width: 100%;
+  border-radius: 6px;
+  aspect-ratio: 3/2;
+  border: 1px solid #32323232;
+  object-fit: cover;
+}
+.container .card h3{
+  font-size: 22px;
+  font-weight: bold;
+  color: #323232;
+  margin-block: 8px;
+}
+.container .card p {
+  color: #32323296;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.container .card .rp{
+  color: #28A745;
+  font-size: 22px;
+  font-weight: bold;
+}
+.container .card .wp{
+  color: #DC3545;
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 4px;
+  /* text-decoration: line-through; الخط مداري علي الرقم جدا فانا انا اتجهت لحل تاني */
+  position: relative;
+  display: inline-block;
+}
+/* الحل التاني عملت ديف كخط ماشي ف نص الكلمه  */
+.container .card .wp .line { 
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed #DC3545;
+}
+.limit-2-lines {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+
+  line-clamp: 2;            /* النسخة القياسية */
+  -webkit-line-clamp: 2;    /* النسخة الخاصة بالمتصفحات الحالية */
+
+  overflow: hidden;
+}
+
+.action {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  gap: 5px;
+  margin-top: 20px;
+}
+.action .adding {
+  height: 50px;
+  width: 220px;
+  font-size: 20px;
+  background-color: #007BFF;
+  color: #ffffff ;
+  border-radius: 0 0 0 6px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  font-weight: bold;
+  border: none;
+}
+.action .adding img {
+  margin-right: 3px;
+}
+.action .emotion {
+  height: 50px;
+  width: 50px;
+  border: 2px solid #007BFF;
+  background-color: #ffffff;
+  color: #007BFF;
+  border-radius: 0 0 6px 0;
+  font-weight: bold;
+}
